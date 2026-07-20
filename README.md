@@ -91,7 +91,8 @@ npm install
 3. Create a `.env` file
 
 ```env
-MONGO_URI=my_mongodb_connection_string
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_jwt_secret
 PORT=3000
 ```
 
