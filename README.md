@@ -73,7 +73,7 @@ VISTORA/
 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/VISTORA.git
+git clone https://github.com/Kanak-tech/VISTORA.git
 ```
 
 2. Install dependencies
@@ -86,7 +86,7 @@ npm install
 3. Create a `.env` file
 
 ```env
-MONGO_URI=your_mongodb_connection_string
+MONGO_URI=my_mongodb_connection_string
 PORT=3000
 ```
 
