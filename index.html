@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vistora</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="header">
+      <div class="logo border" style="font-size:20px;">
+      </div>
+
+      <div class="search-bar border">
+        <div class="icon">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        <input type="text" placeholder="Search for products & brands" name="search-bar" id="search1">
+      </div>
+
+
+      <a href="login/login.html" class="profile border">
+        <i class="fa-solid fa-circle-user"></i>
+        <span>Account</span>
+      </a>
+
+      <a href="cart/cart.html" class="Cart border">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span>Cart</span>
+      </a>
+  </header>
+
+  <div class="category-bar">
+    <div class="category-ms border">
+    <a href="category/category.html?category=fashion">Fashion</a></div>
+    <div class="category-ms border">
+    <a href="category/category.html?category=home">Home</a></div>
+    <div class="category-ms border">
+    <a href="category/category.html?category=electronics">Electronics</a></div>
+    <div class="category-ms border">
+    <a href="category/category.html?category=beauty">Beauty</a></div>
+     <div class="category-ms border">
+    <a href="category/category.html?category=appliance">Appliance</a></div>
+    <div class="category-ms border">
+    <a href="category/category.html?category=food">Food</a></div>
+    <div class="category-msg border">
+    <a href="category/category.html?category=toys">Toys</a></div>
+    <div class="category-msg border">
+    <a href="category/category.html?category=mobiles">Mobiles</a>
+  </div>
+</div>
+  <div class="panel">
+    <div class="panel-ms">
+      <p>
+        Welcome to VISTORA. Explore thousands of quality products across multiple categories with exciting offers and
+        secure checkout.
+        <a href="category/category.html?category=home">View All Products</a>
+      </p>
+    </div>
+  </div>
+
+  <div class="products">
+    <div class="box">
+      <div class="box-content">
+        <a href="category/category.html?category=indian">
+        <div class="box-img" style="background-image:url('images/img.webp')"></div>
+        <h3>Indian</h3>
+        </a>
+      </div>
+    </div>
+    <div class="box">
+      <div class="box-content">
+        <a href="category/category.html?category=western">
+        <div class="box-img" style="background-image:url('images/box2.webp')"></div>
+        <h3>Western</h3>
+        </a>
+      </div>
+    </div>
+    <div class="box">
+      <div class="box-content">
+        <a href="category/category.html?category=formal">
+        <div class="box-img" style="background-image:url('images/box3.webp')"></div>
+        <h3>Formal</h3>
+        </a>
+      </div>
+    </div>
+    <div class="box">
+      <div class="box-content">
+        <a href="category/category.html?category=shoes">
+        <div class="box-img" style="background-image:url('images/box4.webp')"></div>
+        <h3>Shoes</h3>
+        </a>
+      </div>
+    </div>
+    <br><br>
+
+    <div class="box1">
+      <div class="box-content1">
+        <div class="box-img1 product2" style="background-image:url('images/mobile2_img.jpg')"></div>
+        <p>iPhone 14 Pro Max</p>
+        <p class="price">₹79,999</p>
+        <button type="button" class="cart-btn" onclick="addToCart('iPhone 14 Pro Max',79999,'images/mobile2_img.jpg')">
+         Add to Cart
+        </button>
+      </div>
+    </div>
+    <div class="box1">
+      <div class="box-content1">
+        <div class="box-img1 " style="background-image:url('images/box3_image.jpg')"></div>
+        <p>Home Decor</p>
+        <p class="price">₹9999</p>
+        <button type="button" class="cart-btn" onclick="addToCart('Home Decor',9999,'images/box3_image.jpg')">
+         Add to Cart
+        </button>
+      </div>
+    </div>
+    <div class="box1">
+      <div class="box-content1">
+        <div class="box-img1" style="background-image:url('images/chair_img.jpg')"></div>
+        <p>Contemporary Accent Chair</p>
+        <p class="price">₹5294</p>
+        <button  type="button" class="cart-btn" onclick="addToCart('Contemporary Accent Chair',5294,'images/chair_img.jpg')">
+         Add to Cart
+        </button>
+      </div>
+    </div>
+    <div class="box1">
+      <div class="box-content1">
+        <div class="box-img1" style="background-image:url('images/clothe-img.jpg')"></div>
+        <p>Bussiness Suit</p>
+        <p class="price">₹23,009</p>
+        <button  type="button" class="cart-btn" onclick="addToCart('Bussiness Suit',23009,'images/clothe-img.jpg')">
+         Add to Cart
+        </button>
+      </div>
+    </div>
+    <div class="box1">
+      <div class="box-content1">
+        <div class="box-img1" style="background-image:url('images/heels_img.png')"></div>
+        <p>YSL (Yves Saint Laurent) Heels</p>
+        <p class="price">₹1,06,000</p>
+        <button type="button" class="cart-btn" onclick="addToCart('YSL (Yves Saint Laurent) Heels',106000,'images/heels_img.png')">
+         Add to Cart
+        </button>
+      </div>
+    </div>
+    <div class="box1">
+      <div class="box-content1">
+        <div class="box-img1" style="background-image:url('images/box6_image.jpg')"></div>
+        <p>Idols & figurines</p>
+        <p class="price">₹9089</p>
+        <button type="button" class="cart-btn" onclick="addToCart('idols & figurines',9089,'images/box6_image.jpg')">
+         Add to Cart
+        </button>
+
+      </div>
+    </div>
+    <div class="box1">
+      <div class="box-content1">
+        <div class="box-img1" style="background-image:url('images/beauty_img.jpg')"></div>
+        <p>Rouge à Lèvres Mat Odalie Lipstick</p>
+        <p class="price">₹5,310</p>
+        <button type="button" class="cart-btn" onclick="addToCart('Rouge à Lèvres Mat - 500 Odalie Lipstick',5310,'images/beauty_img.jpg')">
+         Add to Cart
+        </button>
+      </div>
+    </div>
+    <div class="box1">
+      <div class="box-content1">
+        <div class="box-img1" style="background-image:url('images/necklace_img.jpg')"></div>
+        <b>Necklace</b>
+        <p class="price">₹1,00,00</p>
+        <button type="button" class="cart-btn" onclick="addToCart('Necklace',100000,'images/necklace_img.jpg')">
+         Add to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="foot-panel1">
+        <a href="../index.html">← Back to Top</a>
+      </div>
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3>Vistora</h3>
+        <p>Your one-stop destination for fashion, electronics, beauty, furniture and much more.</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <a href="index.html">Home</a>
+        <a href="login/login.html">Account</a>
+        <a href="cart/cart.html">Cart</a>
+      </div>
+
+      <div class="footer-section">
+        <h3>Categories</h3>
+        <a href="category/category.html?category=fashion">Fashion</a>
+        <a href="category/category.html?category=electronics">Electronics</a>
+        <a href="category/category.html?category=furniture">Furniture</a>
+        <a href="category/category.html?category=beauty">Beauty</a>
+      </div>
+
+      <div class="footer-section">
+        <h3>Contact</h3>
+        <p><a href ="mailto:supportvistora@gmail.com">supportvistora@gmail.com</a></p>
+        <p><a href ="tel:+91 9876543210">+91 9876543210</a></p>
+      </div>
+    </div>
+
+    <div class="copyright">
+    <i class="fa-solid fa-copyright"></i>
+     2026 Vistora. All Rights Reserved.
+    </div>
+  </footer>
+  <script src="script.js"></script>
+
+</body>
+</html>
